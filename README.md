@@ -1,1 +1,0 @@
-# AKMAL-VANESA
